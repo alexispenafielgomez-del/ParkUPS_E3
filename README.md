@@ -380,7 +380,7 @@ https://github.com/alexispenafielgomez-del/ParkUPS_E3
 ## 13. Autor
 
 Proyecto académico desarrollado para la asignatura Sistemas Distribuidos.
-Nombre: Alexis Joel Peñafiel Gomez 
+Nombre Alexis Joel Peñafiel Gomez 
 Universidad Politécnica Salesiana  
 Carrera de Computación  
 Periodo académico 2026–2027
